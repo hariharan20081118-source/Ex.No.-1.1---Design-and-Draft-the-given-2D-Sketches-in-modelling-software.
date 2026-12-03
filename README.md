@@ -59,3 +59,7 @@ finish the project.
 
 <img width="767" height="542" alt="image" src="https://github.com/user-attachments/assets/866f185b-e7e7-4d81-b0be-ad432a8a0900" />
 
+## Result:
+
+Thus the given sketch is drawn and drafted using fusion 360 tool.
+
