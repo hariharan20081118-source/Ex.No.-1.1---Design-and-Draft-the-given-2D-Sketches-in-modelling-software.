@@ -51,11 +51,11 @@ finish the project.
 
 14. So finally we finish our project by extrude it on 15mm
 
-sketch:
+## sketch:
 
 <img width="642" height="400" alt="image" src="https://github.com/user-attachments/assets/ee01f44f-2b6f-442e-8c29-0a7b73a6d4a6" />
 
-output:
+## output:
 
 <img width="767" height="542" alt="image" src="https://github.com/user-attachments/assets/866f185b-e7e7-4d81-b0be-ad432a8a0900" />
 
