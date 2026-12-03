@@ -13,36 +13,50 @@ To sketch the given drawing with dimensions using fusion 360 tool.
   
 ## PROCEDURE
 
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch
+1.First we should open the fusion 360,then select new to create a new project. 
+2.We should select the view as front or top or which view we want. 
+3.Then click create sketch to start our project. 
+4. Central Star / Multi-lobe Profile: Inner lobes have a radius of R6. 
+5. Outer Diameter Arc: Diametral reference of Ø40 and Ø66 around the central body.
 
-![image](https://user-images.githubusercontent.com/113594316/198206497-ca83d495-119b-45cd-b43d-8ca3ea7e9544.png)
+<img width="762" height="507" alt="image" src="https://github.com/user-attachments/assets/e489d4ad-995d-4bd8-9545-66741b204f8c" />
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+6.Center-to-Center Distance (Horizontal): 47 mm on both the left side and right side from the 
+central vertical axis (total span = 94 mm). 
+7. 26 mm upward vertical distance to the upper reference. 
+8.24 mm downward vertical distance to the lower feature. 
+9. By using this we can align the lines and curves as what we want so we are using this here.
 
-![image](https://user-images.githubusercontent.com/113594316/198206562-68463016-3f32-4a87-aa5b-7a17dd023b31.png)
+<img width="800" height="643" alt="image" src="https://github.com/user-attachments/assets/0375ccc1-ac54-4af7-9055-a1f897dfa730" />
 
-5.	Use inspect feature to measure the dimensions of sketch.
+10. By using Tangent option we can easily connect a circle to a line which we called tangent so 
+this plays a major role here do do such things.
 
-![image](https://user-images.githubusercontent.com/113594316/198206621-6348e8a3-4bbd-4a1f-96d3-db16fbf933d9.png)
+<img width="808" height="457" alt="image" src="https://github.com/user-attachments/assets/00c1dc24-f189-4a0c-9c1e-c149fc1a73b3" />
 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
+11. By using trim options we can trim the unwanted things so we can make the project as the 
+project given in the figure.
 
-![image](https://user-images.githubusercontent.com/113594316/198206639-31c4bdb5-b13e-4106-bcf5-125c294aa03e.png)
+<img width="738" height="458" alt="image" src="https://github.com/user-attachments/assets/68325f37-ca59-4a9c-8e22-39e407320b1c" />
 
-7.	After finishing the sketch switch to drawing mode to plot the sketch in ISO standard.
+12. Now finally we can use the mirror option for mirroring the object so the final result as the 
+output we can create.
 
-![image](https://user-images.githubusercontent.com/113594316/198206697-2e3ead2b-7d1e-436e-bc36-aa2e73c1e78e.png)
+<img width="762" height="465" alt="image" src="https://github.com/user-attachments/assets/d49cbff9-d3fc-4ea7-b274-8ff1d33a462f" />
 
-![image](https://user-images.githubusercontent.com/113594316/198206721-8ad45462-2675-4be2-964f-621c8fc4490e.png)
+13.Thus the project is formed by these  much of steps and finally give the finish sketch  option to 
+finish the project.
+
+<img width="717" height="310" alt="image" src="https://github.com/user-attachments/assets/38c4c116-01f0-4124-b9ce-71023a91a4f6" />
+
+14. So finally we finish our project by extrude it on 15mm
+
+sketch:
+
+<img width="632" height="417" alt="image" src="https://github.com/user-attachments/assets/2a1290ce-5e1e-4f28-9639-7176849eb973" />
+
+output:
+
+<img width="770" height="533" alt="image" src="https://github.com/user-attachments/assets/c6596bc1-e53c-4096-9450-0441b2a424df" />
 
 
-## SKETCHS
-![image](https://user-images.githubusercontent.com/113594316/198208087-87ed794e-5f1c-4583-82e0-f29699dfc305.png)
-
-## OUTPUT
-
-
-## RESULT
-Thus the given sketch is drawn and drafted using fusion 360 tool.
